@@ -53,7 +53,7 @@ If you see 1.14.1 or 0.30.4 anywhere → you were probably exposed.
 
 ### Check for RAT Artifacts on macOS
 
-```bash
+```
 ls -la /Library/Caches/com.apple.act.mond 2>/dev/null
 ```
 
